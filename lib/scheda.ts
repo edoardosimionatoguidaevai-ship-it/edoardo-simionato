@@ -59,7 +59,7 @@ export const GUIDE_LABELS: { key: keyof GuideCertificate; label: string }[] = [
   { key: 'notturne', label: 'Notturne' },
 ]
 
-export const ALTRE_VERIFICHE_LABELS: { key: keyof GuideCertificate; label: string }[] = [
+export const STRADE_LABELS: { key: keyof GuideCertificate; label: string }[] = [
   { key: 'sanCarlo', label: 'San Carlo' },
   { key: 'castelnuovo', label: 'Castelnuovo' },
   { key: 'madignano', label: 'Madignano' },
@@ -67,6 +67,9 @@ export const ALTRE_VERIFICHE_LABELS: { key: keyof GuideCertificate; label: strin
   { key: 'pandino', label: 'Pandino' },
   { key: 'sanBernardino', label: 'S. Bernardino' },
   { key: 'montodine', label: 'Montodine' },
+]
+
+export const ALTRE_VERIFICHE_LABELS: { key: keyof GuideCertificate; label: string }[] = [
   { key: 'domandePrimaFase', label: 'Domande prima fase' },
   { key: 'simulazioneEsame', label: 'Simulazione esame' },
 ]
