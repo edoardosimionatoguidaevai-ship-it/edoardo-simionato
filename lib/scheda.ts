@@ -48,6 +48,7 @@ export interface GuideCertificate {
   lodi: boolean
   pandino: boolean
   sanBernardino: boolean
+  montodine: boolean
   domandePrimaFase: boolean
   simulazioneEsame: boolean
 }
@@ -65,6 +66,7 @@ export const ALTRE_VERIFICHE_LABELS: { key: keyof GuideCertificate; label: strin
   { key: 'lodi', label: 'Lodi' },
   { key: 'pandino', label: 'Pandino' },
   { key: 'sanBernardino', label: 'S. Bernardino' },
+  { key: 'montodine', label: 'Montodine' },
   { key: 'domandePrimaFase', label: 'Domande prima fase' },
   { key: 'simulazioneEsame', label: 'Simulazione esame' },
 ]
@@ -95,6 +97,7 @@ function schedaVuota(allievoId: string): Scheda {
       lodi: false,
       pandino: false,
       sanBernardino: false,
+      montodine: false,
       domandePrimaFase: false,
       simulazioneEsame: false,
     },
