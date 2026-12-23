@@ -1,6 +1,6 @@
 import jsPDF from 'jspdf'
 import { Allievo } from './allievi'
-import { ALTRE_VERIFICHE_LABELS, AREE, GUIDE_LABELS, LIVELLO_LABELS, Scheda, VOCI } from './scheda'
+import { ALTRE_VERIFICHE_LABELS, AREE, GUIDE_LABELS, STRADE_LABELS, LIVELLO_LABELS, Scheda, VOCI } from './scheda'
 
 const BLU = [30, 58, 138] as const
 const TESTO = [30, 41, 59] as const
@@ -119,6 +119,7 @@ export function generaReportPdf(allievo: Allievo, scheda: Scheda): jsPDF {
   }
 
   stampaElencoVerifiche('GUIDE CERTIFICATE', GUIDE_LABELS)
+  stampaElencoVerifiche('STRADE', STRADE_LABELS)
   stampaElencoVerifiche('ALTRE VERIFICHE', ALTRE_VERIFICHE_LABELS)
 
   saltaPaginaSeNecessario(14)
